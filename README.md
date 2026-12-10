@@ -1,7 +1,6 @@
 <div align="center">
-  <img src="assets/elsa-logo.webp" alt="Elsa Khrazi logo" width="180" />
   <h1>Introducing Elsa</h1>
-  <p>A warm, RTL e-commerce experience for Elsa Khrazi — a boutique notions store for makers, tailors, and craft lovers.</p>
+  <p>یک تجربهٔ فروشگاهی برای خرازی السا<br/>A polished storefront for Elsa Khrazi.</p>
 </div>
 
 <p align="center">
@@ -11,63 +10,49 @@
   <img src="https://img.shields.io/badge/Tailwind_CSS-4-06b6d4?style=flat-square&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
 </p>
 
-## The idea
+## معرفی | About
 
-Elsa is a Persian-first storefront designed around the small details that make creative work possible. The interface uses an RTL layout, a calm ivory-and-blue visual system, concise product information, and clear paths from discovery to cart.
+السا یک فروشگاه آنلاین برای نخ، روبان، دکمه، زیپ، کریستال، مروارید و خرج‌کارهای دست‌ساز است. طراحی با تمرکز بر راست‌چین بودن، جست‌وجوی ساده، دسته‌بندی تصویری و مسیر کوتاه خرید انجام شده است.
 
-The project was built as a portfolio-grade front-end for a real-world retail scenario. It balances brand storytelling with practical shopping flows, while keeping the visual language friendly and focused.
+Elsa is an RTL e-commerce storefront for threads, ribbons, buttons, zippers, crystals, pearls, and fashion notions. The experience combines clear product discovery, visual categories, concise product cards, and a short path to cart.
 
-## What is included
+## امکانات | Highlights
 
-- Persian RTL storefront with responsive layouts for desktop and mobile
-- Editorial home page with hero messaging, featured products, new arrivals, and promotional sections
-- Product catalogue with sorting, category browsing, search-ready structure, favorites, and add-to-cart actions
-- Dedicated category, product detail, authentication, cart, checkout, profile, orders, addresses, and favorites views
-- Admin-facing routes for products, categories, orders, shipping, content, customers, reviews, coupons, and media
-- Reusable UI components, motion details, loading states, empty states, and responsive product cards
-- API-ready data layer with fallback preview content for an immediate front-end demo
+- **فروشگاه RTL | RTL storefront:** responsive Persian-first layout for desktop and mobile.
+- **کاتالوگ تصویری | Visual catalogue:** product cards with edited, consistent product photography.
+- **دسته‌بندی‌ها | Categories:** image-led browsing for all craft and sewing categories.
+- **خرید | Shopping flow:** search-ready structure, sorting, favorites, cart, checkout, profile, orders, and addresses.
+- **مدیریت | Admin routes:** products, categories, orders, shipping, content, customers, reviews, coupons, and media.
+- **API-ready:** local preview data keeps the front-end presentable while the API layer is connected.
 
-## Selected screens
+## صفحات منتخب | Selected screens
 
-### Home — brand-led discovery
+### صفحهٔ اصلی | Home
 
-<img src="assets/screenshots/home.webp" alt="Elsa Khrazi home page" width="100%" />
+<img src="assets/screenshots/home.webp" alt="Elsa home page" width="62%" />
 
-### Products — a focused catalogue experience
+### فروشگاه | Products
 
-<img src="assets/screenshots/products.webp" alt="Elsa Khrazi products page" width="100%" />
+<img src="assets/screenshots/products.webp" alt="Elsa products page" width="62%" />
 
-### Categories — visual browsing by craft need
+### دسته‌بندی‌ها | Categories
 
-<img src="assets/screenshots/categories.webp" alt="Elsa Khrazi categories page" width="100%" />
+<img src="assets/screenshots/categories.webp" alt="Elsa categories page" width="62%" />
 
-### About — a simple brand story page
+### دربارهٔ ما | About
 
-<img src="assets/screenshots/about.webp" alt="Elsa Khrazi about page" width="100%" />
+<img src="assets/screenshots/about.webp" alt="Elsa about page" width="62%" />
 
-## Technology
+## تکنولوژی | Technology
 
-| Area | Stack |
-| --- | --- |
-| UI | React, TypeScript, Tailwind CSS |
-| Build | Vite |
-| Routing | Wouter |
-| Interaction | Framer Motion, Lucide Icons |
-| Components | Radix UI primitives |
-| Data | API-ready client layer with local preview fallback |
-
-## Run locally
-
-```bash
-pnpm install
-pnpm dev
-```
-
-The development server runs on `http://localhost:3000` by default.
-
-## Project note
-
-This repository is the presentation layer for Elsa Khrazi. Product and content data can be connected to the accompanying API through the existing client service layer without changing the main storefront structure.
+| بخش            | Stack                                           |
+| -------------- | ----------------------------------------------- |
+| UI             | React, TypeScript, Tailwind CSS                 |
+| Build          | Vite                                            |
+| Routing        | Wouter                                          |
+| Motion & icons | Framer Motion, Lucide                           |
+| Components     | Radix UI                                        |
+| Data           | API-ready client layer + local preview fallback |
 
 <div align="center">
   <sub>Designed and developed for Elsa Khrazi.</sub>
